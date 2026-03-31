@@ -2,6 +2,7 @@
 title: "Why Full Table Scans Are Misunderstood"
 date: 2026-03-30
 draft: false
+categories: ["databases"]
 ---
 
 Everyone learns that full table scans are bad. Slap an index on it, job done. But that rule breaks down more often than people admit.

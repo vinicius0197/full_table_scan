@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Databases on Full Table Scan</title>
+    <link>http://localhost:1313/categories/databases/</link>
+    <description>Recent content in Databases on Full Table Scan</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Mon, 30 Mar 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="http://localhost:1313/categories/databases/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Why Full Table Scans Are Misunderstood</title>
+      <link>http://localhost:1313/posts/why-full-table-scans-are-misunderstood/</link>
+      <pubDate>Mon, 30 Mar 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/why-full-table-scans-are-misunderstood/</guid>
+      <description>&lt;p&gt;Everyone learns that full table scans are bad. Slap an index on it, job done. But that rule breaks down more often than people admit.&lt;/p&gt;
+&lt;h2 id=&#34;when-an-index-makes-things-worse&#34;&gt;When an index makes things worse&lt;/h2&gt;
+&lt;p&gt;Indexes aren&amp;rsquo;t free. Each one adds overhead to writes, takes up disk space, and — crucially — can actually be &lt;em&gt;slower to read&lt;/em&gt; than a sequential scan when you&amp;rsquo;re touching a large fraction of the table.&lt;/p&gt;
+&lt;p&gt;The database has to make a choice: follow index pointers jumping around the heap, or just read pages top to bottom. For small, selective queries, the index wins. For anything touching more than ~5–10% of rows, the sequential scan often wins.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

@@ -2,6 +2,10 @@ baseURL = 'https://vinicius.github.io/full_table_scan'
 languageCode = 'en-us'
 title = 'Full Table Scan'
 theme = 'papermod'
+[taxonomies]
+  category = 'categories'
+  tag = 'tags'
+
 [pagination]
   pagerSize = 10
 
@@ -17,4 +21,9 @@ theme = 'papermod'
 
 [params.label]
   text = 'Full Table Scan'
+
+[[menus.main]]
+  name = 'Categories'
+  url = '/categories/'
+  weight = 1
 

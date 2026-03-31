@@ -2,6 +2,7 @@
 title: "Hello World"
 date: 2026-03-31
 draft: false
+categories: ["meta"]
 ---
 
 First post. This is what writing looks like — just Markdown below the `---` block.
