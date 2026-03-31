@@ -1,7 +1,7 @@
 baseURL = 'https://vinicius0197.github.io/full_table_scan'
 languageCode = 'en-us'
 title = 'Full Table Scan'
-theme = 'papermod'
+theme = 'PaperMod'
 [taxonomies]
   category = 'categories'
   tag = 'tags'
