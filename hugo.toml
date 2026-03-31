@@ -1,0 +1,17 @@
+baseURL = 'https://vinicius.github.io/full_table_scan'
+languageCode = 'en-us'
+title = 'Full Table Scan'
+theme = 'papermod'
+[pagination]
+  pagerSize = 10
+
+[params]
+  homeInfoParams = false
+  ShowReadingTime = true
+  ShowPostNavLinks = true
+  ShowBreadCrumbs = false
+  ShowCodeCopyButtons = true
+
+[params.label]
+  text = 'Full Table Scan'
+
