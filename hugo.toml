@@ -6,11 +6,14 @@ theme = 'papermod'
   pagerSize = 10
 
 [params]
-  homeInfoParams = false
   ShowReadingTime = true
   ShowPostNavLinks = true
   ShowBreadCrumbs = false
   ShowCodeCopyButtons = true
+
+[params.homeInfoParams]
+  Title = "Hi, I'm Vinicius"
+  Content = "A blog about performance in software systems — query plans, slow queries, profiling, and the dark art of making things fast."
 
 [params.label]
   text = 'Full Table Scan'

@@ -1,4 +1,9 @@
-.first-entry {
+.home-info {
+    margin-bottom: var(--gap);
+    min-height: unset;
+}
+
+.first-entry:not(.home-info) {
     display: block;
     min-height: unset;
     margin: 0 0 var(--gap) 0;
@@ -9,16 +14,16 @@
     transition: transform .1s;
 }
 
-.first-entry:active {
+.first-entry:not(.home-info):active {
     transform: scale(.96);
 }
 
-.first-entry .entry-header h2 {
+.first-entry:not(.home-info) .entry-header h2 {
     font-size: 24px;
     line-height: 1.3;
 }
 
-.first-entry .entry-content {
+.first-entry:not(.home-info) .entry-content {
     margin: 8px 0;
     color: var(--secondary);
     font-size: 14px;
@@ -29,7 +34,7 @@
     -webkit-line-clamp: 2;
 }
 
-.first-entry .entry-footer {
+.first-entry:not(.home-info) .entry-footer {
     color: var(--secondary);
     font-size: 13px;
 }
